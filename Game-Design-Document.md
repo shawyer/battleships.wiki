@@ -13,4 +13,4 @@
 
 
 # 6. Assets
-http://smcameron.github.io/dueling-masters-of-space-time/mostly-white-gameboard-2.jpg
+## http://smcameron.github.io/dueling-masters-of-space-time/mostly-white-gameboard-2.jpg
