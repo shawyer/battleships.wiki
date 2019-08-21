@@ -13,4 +13,5 @@
 
 
 # 6. Assets
-## http://smcameron.github.io/dueling-masters-of-space-time/mostly-white-gameboard-2.jpg
+## Battleship Arena (10x10): http://smcameron.github.io/dueling-masters-of-space-time/mostly-white-gameboard-2.jpg
+## Water splash audio effect: https://www.youtube.com/watch?v=Zb6XCQxiiXE
