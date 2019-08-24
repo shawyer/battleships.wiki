@@ -6,4 +6,4 @@
 * [Game screens and flow](https://github.com/shawyer/battleships/wiki#game-screens-and-flow)
 * [User interface](https://github.com/shawyer/battleships/wiki#user-interface)
 * [Gameplay](https://github.com/shawyer/battleships/wiki#gameplay)
-* [Gameplay](https://github.com/shawyer/battleships/wiki#assets)
+* [Assets](https://github.com/shawyer/battleships/wiki#assets)
