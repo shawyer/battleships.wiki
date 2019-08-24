@@ -48,3 +48,9 @@ The game is played with four grids and the typical standard for each grids are 1
 [Battleships](https://store.playstation.com/store/api/chihiro/00_09_000/container/GB/en/999/EP0001-CUSA04286_00-HGCBATTLESHIPPS4/1556622123000/image?w=360&h=360&bg_color=000000&opacity=100&_version=00_09_000)
 
 ![Battleships](https://store.playstation.com/store/api/chihiro/00_09_000/container/GB/en/999/EP0001-CUSA04286_00-HGCBATTLESHIPPS4/1556622123000/image?w=360&h=360&bg_color=000000&opacity=100&_version=00_09_000)
+
+[Ships](https://foreignpolicy.com/wp-content/uploads/2012/10/battleships8.jpg?w=625)
+
+![Ships](https://foreignpolicy.com/wp-content/uploads/2012/10/battleships8.jpg?w=625)
+
+[Water splash](https://youtu.be/385dsklaW2A)
