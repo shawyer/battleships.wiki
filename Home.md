@@ -17,17 +17,19 @@ The visual style is minimalist and cubic. The audio style is unknown.
 
 ### Game screens
 
-Intro screen: a short video clip of game introduction splashing on the screen Main screen: will show a few selections (New game, Continue, History, Setting) 
+**Intro screen**: a short video clip of game introduction splashing on the screen 
 
-Player's selection: this screen will prompt player to select between "Single-player" or "2 players" 
+**Main screen**: will show a few selections (New game, Continue, History, Setting...) 
 
-Score history: user can check the point history of the previous gameplays 
+**Player's selection**: this screen will prompt player to select between "Single-player" or "2 players" 
 
-Setting: users can change some settings such as graphics option, volume control... 
+**Score history**: user can check the point history of the previous gameplays 
 
-Exit: allow user to quit the game application
+**Setting**: users can change some settings such as graphics option, volume control... 
 
-Exit confirmation: prompt the user to confirm exiting the application
+**Exit**: allow user to quit the game application
+
+**Exit confirmation**: prompt the user to confirm exiting the application
 
 ### The flow of the game
 User will start with the main screen, then the user can select to start a new game, continue the previous played-game or change some settings for the game.
