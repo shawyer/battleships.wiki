@@ -49,15 +49,27 @@ The game is played with four grids and the typical standard for each grids are 1
 ## Assets
 * [Battleships](https://store.playstation.com/store/api/chihiro/00_09_000/container/GB/en/999/EP0001-CUSA04286_00-HGCBATTLESHIPPS4/1556622123000/image?w=360&h=360&bg_color=000000&opacity=100&_version=00_09_000)
 
-![Battleships](https://store.playstation.com/store/api/chihiro/00_09_000/container/GB/en/999/EP0001-CUSA04286_00-HGCBATTLESHIPPS4/1556622123000/image?w=360&h=360&bg_color=000000&opacity=100&_version=00_09_000)
 
 * [Ships](https://foreignpolicy.com/wp-content/uploads/2012/10/battleships8.jpg?w=625)
 
-![Ships](https://foreignpolicy.com/wp-content/uploads/2012/10/battleships8.jpg?w=625)
 
 * [Water splash](https://youtu.be/385dsklaW2A)
 
 ## Coding Standards
-* Use **PascalCasing** for class names and methods name. (Consistent with the Microsoft's .NET Framework and easy to read.)
+* **USE** "PascalCasing" for class names and methods name. 
+
+* **USE** "camelCasing" for method arguments and local variables.
+
+* **USE** "PascalCasing" for abbreviations 3 characters or more (2 chars are bot uppercase).
+
+* **USE** "Predefined type names" instead of system type names like Int16, Single, UInt64, etc.
+
+* **DO NOT USE** "Hungarian" notation or any other type identification in identifiers.
+
+* **DO NOT USE** "Screaming Caps" for constants or read-only variables.
+
+* **DO NOT USE** "Underscores" in identifiers. (Exception: you can prefix private static variables with an underscore).
+
+* **AVOID USING** "Abbreviations". (Exceptions: abbreviations commonly used as names, such as Id, Xml, Ftp, Uri)
 
 
