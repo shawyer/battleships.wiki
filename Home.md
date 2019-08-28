@@ -55,7 +55,7 @@ The game is played with four grids and the typical standard for each grids are 1
 
 * [Water splash](https://youtu.be/385dsklaW2A)
 
-## Coding Standards
+## [Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 * **USE** "PascalCasing" for class names and methods name. 
 
 * **USE** "camelCasing" for method arguments and local variables.
