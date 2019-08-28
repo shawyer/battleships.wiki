@@ -6,4 +6,4 @@
 * [User interface](https://github.com/shawyer/battleships/wiki#user-interface)
 * [Gameplay](https://github.com/shawyer/battleships/wiki#gameplay)
 * [Assets](https://github.com/shawyer/battleships/wiki#assets)
-* [Coding Standards](https://github.com/shawyer/battleships/wiki#coding-standards)
+* [Coding standards](https://github.com/shawyer/battleships/wiki#coding-standards)
