@@ -55,6 +55,9 @@ The game is played with four grids and the typical standard for each grids are 1
 
 * [Water splash](https://youtu.be/385dsklaW2A) (The sound effect when a player missed a shot)
 
+
+* [Boom](https://www.youtube.com/watch?v=r9q_T4lhdeo) (The sound effect when one of the ships being hit)
+
 ## [Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 * **USE** "PascalCasing" for class names and methods name. 
 
