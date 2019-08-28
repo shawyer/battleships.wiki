@@ -63,7 +63,8 @@ The game is played with four grids and the typical standard for each grids are 1
 
 ## [Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 * **USE** "PascalCasing" for class names and methods name. 
-`public class ClientActivity
+```c#
+public class ClientActivity
 {
     public void ClearStatistics()
     {
@@ -73,19 +74,82 @@ The game is played with four grids and the typical standard for each grids are 1
     {
         //...
     }
-}`
+}
+```
 * **USE** "camelCasing" for method arguments and local variables.
-
+```c#
+public class UserLog
+{
+    public void Add(LogEvent logEvent)
+    {
+        int itemCount = logEvent.Items.Count;
+        // ...
+    }
+}
+```
 * **USE** "PascalCasing" for abbreviations 3 characters or more (2 chars are bot uppercase).
-
+```c#
+HtmlHelper htmlHelper;
+FtpTransfer ftpTransfer;
+UIControl uiControl;
+```
 * **USE** "Predefined type names" instead of system type names like Int16, Single, UInt64, etc.
-
+```c#
+// Correct
+string firstName;
+int lastIndex;
+bool isSaved;
+ 
+// Avoid
+String firstName;
+Int32 lastIndex;
+Boolean isSaved;
+```
 * **DO NOT USE** "Hungarian" notation or any other type identification in identifiers.
-
+```c#
+// Correct
+int counter;
+string name;
+ 
+// Avoid
+int iCounter;
+string strName;
+```
 * **DO NOT USE** "Screaming Caps" for constants or read-only variables.
-
+```c#
+// Correct
+public static const string ShippingType = "DropShip";
+ 
+// Avoid
+public static const string SHIPPINGTYPE = "DropShip";
+```
 * **DO NOT USE** "Underscores" in identifiers. (Exception: you can prefix private static variables with an underscore).
-
+```c#
+// Correct
+public DateTime clientAppointment;
+public TimeSpan timeLeft;
+ 
+// Avoid
+public DateTime client_Appointment;
+public TimeSpan time_Left;
+ 
+// Exception
+private DateTime _registrationDate;
+```
 * **AVOID USING** "Abbreviations". (Exceptions: abbreviations commonly used as names, such as Id, Xml, Ftp, Uri)
-
+```c#
+// Correct
+UserGroup userGroup;
+Assignment employeeAssignment;
+ 
+// Avoid
+UserGroup usrGrp;
+Assignment empAssignment;
+ 
+// Exceptions
+CustomerId customerId;
+XmlDocument xmlDocument;
+FtpHelper ftpHelper;
+UriPart uriPart;
+```
 
