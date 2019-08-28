@@ -50,13 +50,16 @@ The game is played with four grids and the typical standard for each grids are 1
 * [Battleships](https://store.playstation.com/store/api/chihiro/00_09_000/container/GB/en/999/EP0001-CUSA04286_00-HGCBATTLESHIPPS4/1556622123000/image?w=360&h=360&bg_color=000000&opacity=100&_version=00_09_000) (The cover of the game)
 
 
-* [Ships](https://foreignpolicy.com/wp-content/uploads/2012/10/battleships8.jpg?w=625) (All type of ships available in the game)
+* [Ships](https://foreignpolicy.com/wp-content/uploads/2012/10/battleships8.jpg?w=625) (All kinds of ships that is available in the game as well as the arena 10x10 grid)
 
 
 * [Water splash](https://youtu.be/385dsklaW2A) (The sound effect when a player missed a shot)
 
 
 * [Boom](https://www.youtube.com/watch?v=r9q_T4lhdeo) (The sound effect when one of the ships being hit)
+
+
+* [Main music](https://www.youtube.com/watch?v=RmW1yl6cPQ8) (Main menu music)
 
 ## [Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 * **USE** "PascalCasing" for class names and methods name. 
