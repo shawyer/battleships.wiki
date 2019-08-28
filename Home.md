@@ -63,7 +63,17 @@ The game is played with four grids and the typical standard for each grids are 1
 
 ## [Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 * **USE** "PascalCasing" for class names and methods name. 
-
+`public class ClientActivity
+{
+    public void ClearStatistics()
+    {
+        //...
+    }
+    public void CalculateStatistics()
+    {
+        //...
+    }
+}`
 * **USE** "camelCasing" for method arguments and local variables.
 
 * **USE** "PascalCasing" for abbreviations 3 characters or more (2 chars are bot uppercase).
