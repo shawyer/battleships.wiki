@@ -56,3 +56,8 @@ The game is played with four grids and the typical standard for each grids are 1
 ![Ships](https://foreignpolicy.com/wp-content/uploads/2012/10/battleships8.jpg?w=625)
 
 * [Water splash](https://youtu.be/385dsklaW2A)
+
+## Coding Standards
+* Use **PascalCasing** for class names and methods name. (Consistent with the Microsoft's .NET Framework and easy to read.)
+
+
