@@ -1,7 +1,7 @@
 # List of Functional Issues
 * When we click the coordinate, the ship isn't exactly placed there but instead 2-3 squares below.
 
-# List of files description (Decide where is is stored)
+# List of files description
 Resources folder contains all the required resources for the battleship program
 * Animations - This animation file contains the splash and explosion animation
 * Bundles - This loads all of the resourced used by the splash screen, images for files and folders
