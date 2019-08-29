@@ -61,6 +61,12 @@ The game is played with four grids and the typical standard for each grids are 1
 
 * [Main music](https://www.youtube.com/watch?v=RmW1yl6cPQ8) (Main menu music)
 
+
+* [Win](https://www.youtube.com/watch?v=kKqAe_3nqc8) (The sound effect when one of the player is winning)
+
+* [Fire](https://www.youtube.com/watch?v=Y62s4ET7fS0) (The sound effect when a ship is firing)
+
+
 ## [Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 * **USE** "PascalCasing" for class names and methods name. 
 ```c#
