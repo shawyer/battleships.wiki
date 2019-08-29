@@ -1,5 +1,5 @@
 **Battle Ship**
-* Game Design 
+* Game Design
   * [Team members](https://github.com/shawyer/battleships/wiki/Game-Design#team-members)
   * [Overview of the gameplay](https://github.com/shawyer/battleships/wiki/Game-Design#overview-of-the-gameplay)
   * [Game screens and flow](https://github.com/shawyer/battleships/wiki/Game-Design#game-screens-and-flow)
@@ -13,4 +13,4 @@
   * [List of files description](https://github.com/shawyer/battleships/wiki/General-Items#list-of-files-description)
   * [Codes/Resources not being used](https://github.com/shawyer/battleships/wiki/General-Items#Codes/Resources-not-being-used)
   * [List of conversion tools](https://github.com/shawyer/battleships/wiki/General-Items#List-of-conversion-tools)
-  * [Extension ideas](https://github.com/shawyer/battleships/wiki/General-Items#Extention-ideas)
+  * [Extension ideas](https://github.com/shawyer/battleships/wiki/General-Items#Extension-ideas)
