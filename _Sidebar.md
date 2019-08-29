@@ -1,5 +1,4 @@
 **Battle Ship**
-
 * Game Design 
   * [Team members](https://github.com/shawyer/battleships/wiki#team-members)
   * [Overview of the gameplay](https://github.com/shawyer/battleships/wiki#overview-of-the-gameplay)
@@ -10,8 +9,8 @@
   * [Coding standards](https://github.com/shawyer/battleships/wiki#coding-standards)
 
 * General Items
-  * [List of functional issues](https://github.com/shawyer/battleships/wiki#list-of-functional-issues)
-  * [List of files description](https://github.com/shawyer/battleships/wiki#team-members)
+  * [List of functional issues](https://github.com/shawyer/battleships/wiki/General-Items#list-of-functional-issues)
+  * [List of files description](https://github.com/shawyer/battleships/wiki#list-of-files-description)
   * [Codes/Resources not being used](https://github.com/shawyer/battleships/wiki#team-members)
   * [List of conversion tools](https://github.com/shawyer/battleships/wiki#team-members)
   * [Extension ideas](https://github.com/shawyer/battleships/wiki#team-members)
