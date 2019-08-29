@@ -1,5 +1,5 @@
 # List of Functional Issues
-
+* When we click the coordinate, the ship isn't exactly placed there but instead 2-3 squares below.
 
 # List of files description (Decide where is is stored)
 Resources folder contains all the required resources for the battleship program
@@ -14,3 +14,6 @@ Resources folder contains all the required resources for the battleship program
 
 
 # Codes/Resources not being used
+Siren.wav audio file is not being used
+
+In the compiling process, the Siren.wav is not found. Moreover, in GameResources.vb it mentions all the sound effect that will be used, it does mention the Siren.wav, but there is no such file is found in the resources/sounds folder. Therefore, the Siren.wav must not being used or needed. 
