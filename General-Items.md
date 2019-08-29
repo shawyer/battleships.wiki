@@ -1,5 +1,10 @@
 # List of Functional Issues
-* When we click the coordinate, the ship isn't exactly placed there but instead 2-3 squares below.
+* Clicking on a coordinate where we want to place the ship after selecting the ship.
+  * The ship gets placed 3-4 squares below the mouse click position.
+* Clicking the arrow when a certain ship is selected.
+  * It's unclear what the arrow is actually for.
+* The game can't be run on a certain device.
+* When compiling, the Siren.wav file isn't found.
 
 # List of files description
 Resources folder contains all the required resources for the battleship program
