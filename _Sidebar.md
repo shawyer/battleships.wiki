@@ -8,3 +8,5 @@
   * [Gameplay](https://github.com/shawyer/battleships/wiki#gameplay)
   * [Assets](https://github.com/shawyer/battleships/wiki#assets)
   * [Coding standards](https://github.com/shawyer/battleships/wiki#coding-standards)
+
+* General Items
