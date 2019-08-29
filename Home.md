@@ -68,7 +68,7 @@ The game is played with four grids and the typical standard for each grids are 1
 * [Fire](https://www.youtube.com/watch?v=Y62s4ET7fS0) (The sound effect when a ship is firing)
 
 
-* ![Arena](http://www.berryreview.com/wp-content/uploads/2009/07/seabattle_storm.jpg) (Another template for arena grid 10x10)
+* [Arena](http://www.berryreview.com/wp-content/uploads/2009/07/seabattle_storm.jpg) (Another template for arena grid 10x10)
 
 ## [Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 * **USE** "PascalCasing" for class names and methods name. 
