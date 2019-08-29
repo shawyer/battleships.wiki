@@ -19,3 +19,4 @@ Siren.wav audio file is not being used
 * In the compiling process, the Siren.wav is not found. Moreover, in GameResources.vb it mentions all the sound effect that will be used, it does mention the Siren.wav, but there is no such file is found in the resources/sounds folder. Therefore, the Siren.wav must not being used or needed. 
 
 # List of Conversion Tools
+* [Telerik](http://converter.telerik.com/)
