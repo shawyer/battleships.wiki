@@ -1,6 +1,6 @@
 **Battle Ship**
 * Game Design 
- * [Team members](https://github.com/shawyer/battleships/wiki/Game-Design#team-members)
+  * [Team members](https://github.com/shawyer/battleships/wiki/Game-Design#team-members)
   * [Overview of the gameplay](https://github.com/shawyer/battleships/wiki/Game-Design#overview-of-the-gameplay)
   * [Game screens and flow](https://github.com/shawyer/battleships/wiki/Game-Design#game-screens-and-flow)
   * [User interface](https://github.com/shawyer/battleships/wiki/Game-Design#user-interface)
