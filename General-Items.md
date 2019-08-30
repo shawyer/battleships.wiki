@@ -34,3 +34,32 @@ In the compiling process, the Siren.wav is not found. Moreover, in GameResources
 * Label all the ships with an interesting name
 * Add a pause and resume button 
 * Add an option to go back to main menu
+
+# Meeting Minutes 1
+**Date/Location: 28-08-2019, EN310**
+
+**Attendees: Daniel Shawyer, Indra Kusuma, Kimhong Lay**
+
+**Start Time: 8.30**
+
+**End Time: 9.30**
+
+**Decisions**
+* Kimhong will be responsible to create the Trello board and inviting the rest of the team members.
+* Kimhong will be responsible to create Toogl team project and inviting the rest of the team members.
+* Daniel will be responsible for adding the VB.Net code base to github.
+* Daniel will be responsible for researching the tools that will be used to convert VB code to C# code.
+* Indra will be responsible for researching a suitable coding standard to be used for the project.
+* Indra will be responsible for making a complete list of files with detailed description in assets.
+* All of the team members will responsible to identify obvious TODO, BUG, or FIXME comments.
+* Kimhong and Indra will be responsible for doing D8 Task
+
+**Actions**
+* Trello board and Toogl has been created and all the team members are invited including the tutor.
+* Decided that Telerik will be used as the tools to convert the VB code to C#.
+* Adding the VB.Net base code to github and research the tools that will be used to convert the VB.Net code to C#.
+* A list of coding standard has been listed.
+* Include a detailed description to each and every assets in wiki.
+* Going through the entire code base to identify TODO, BUG, and FIXME comments.
+* List any function issues in the program and the codes/resources that aren't needed in the program.
+* Adding a list of extension ideas that might be able to make the game more interesting.
