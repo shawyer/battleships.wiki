@@ -29,4 +29,8 @@ In the compiling process, the Siren.wav is not found. Moreover, in GameResources
 * [ICSharp](https://codeconverter.icsharpcode.net/)
 
 # Extension Ideas
-*
+* Make the main menu option become more visible
+* Allow the players to play in full-screen
+* Label all the ships with an interesting name
+* Add a pause and resume button 
+* Add an option to go back to main menu
