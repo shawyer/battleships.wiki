@@ -35,6 +35,9 @@ In the compiling process, the Siren.wav is not found. Moreover, in GameResources
 * Add a pause and resume button 
 * Add an option to go back to main menu
 
+# Existing documentation
+We went through the entire code base and find that most of them are well documented. Above the class code, they provide a brief description of what will the classes do and that really is helpful for those who are working on the project in case there are new members or they happened to forget what the classes is for. However, we also find that some of the code base are lack of documentations, for example the "GameResources.vb", not a single brief description is found. 
+
 # Meeting Minutes 1
 **Date/Location: 28-08-2019, EN310**
 
