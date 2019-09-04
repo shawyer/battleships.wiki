@@ -9,8 +9,8 @@
   * [Coding standards](https://github.com/shawyer/battleships/wiki/Game-Design#coding-standards)
 
 * General Items Lab-4
-  * [List of functional issues](https://github.com/shawyer/battleships/wiki/General-Items#list-of-functional-issues)
-  * [List of files description](https://github.com/shawyer/battleships/wiki/General-Items#list-of-files-description)
-  * [Codes/Resources not being used](https://github.com/shawyer/battleships/wiki/General-Items#Codes/Resources-not-being-used)
-  * [List of conversion tools](https://github.com/shawyer/battleships/wiki/General-Items#List-of-conversion-tools)
-  * [Extension ideas](https://github.com/shawyer/battleships/wiki/General-Items#Extension-ideas)
+  * [List of functional issues](https://github.com/shawyer/battleships/wiki/General-Items-Lab-4#list-of-functional-issues)
+  * [List of files description](https://github.com/shawyer/battleships/wiki/General-Items-Lab-4#list-of-files-description)
+  * [Codes/Resources not being used](https://github.com/shawyer/battleships/wiki/General-Items-Lab-4#Codes/Resources-not-being-used)
+  * [List of conversion tools](https://github.com/shawyer/battleships/wiki/General-Items-Lab-4#List-of-conversion-tools)
+  * [Extension ideas](https://github.com/shawyer/battleships/wiki/General-Items-Lab-4#Extension-ideas)
