@@ -29,6 +29,7 @@ In the compiling process, the Siren.wav is not found. Moreover, in GameResources
 * [ICSharp](https://codeconverter.icsharpcode.net/)
 
 # Extension Ideas
+* Let user choose between different continent (e.g. Indian Ocean, Arctic Ocean...)
 * Make the main menu option become more visible
 * Allow the players to play in full-screen
 * Label all the ships with an interesting name
