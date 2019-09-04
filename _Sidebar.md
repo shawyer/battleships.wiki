@@ -8,7 +8,7 @@
   * [Assets](https://github.com/shawyer/battleships/wiki/Game-Design#assets)
   * [Coding standards](https://github.com/shawyer/battleships/wiki/Game-Design#coding-standards)
 
-* General Items
+* General Items Lab-4
   * [List of functional issues](https://github.com/shawyer/battleships/wiki/General-Items#list-of-functional-issues)
   * [List of files description](https://github.com/shawyer/battleships/wiki/General-Items#list-of-files-description)
   * [Codes/Resources not being used](https://github.com/shawyer/battleships/wiki/General-Items#Codes/Resources-not-being-used)
