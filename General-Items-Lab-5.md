@@ -16,4 +16,11 @@
 * **Indra** is responsible for validating the converted C# code (D4)
 
 **Actions**
-* 
+* **(R1)** The conversion of the code from VB to C# will be done on Telerik, which offers the online code conversion tool which was easy to use from the code conversion.
+
+* **(R2)** The coding standard that we used for the C# project will be as below:
+  * PacalCasing for classes, methods, interface and library
+  * amelCasing for method arguments, variables
+
+
+
