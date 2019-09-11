@@ -23,7 +23,7 @@
   * amelCasing for method arguments, variables
 
 
-* **(R2)** Missing documentation:
+**Missing documentation:**
   * GameController.cs -> PlayHitSequence() function
   * GameController.cs -> PlayMissSequence() function
   * GameResources.cs -> LoadFonts() function
