@@ -23,4 +23,56 @@
   * amelCasing for method arguments, variables
 
 
+* **(R2)** Missing documentation:
+  * GameController.cs -> PlayHitSequence() function
+  * GameController.cs -> PlayMissSequence() function
+  * GameResources.cs -> LoadFonts() function
+  * GameResources.cs -> LoadImages() function
+  * GameResources.cs -> LoadSounds() function
+  * GameResources.cs -> LoadMusic() function
+  * GameResources.cs -> ShowLoadingScreen() function
+  * GameResources.cs -> PlaySwinGameIntro() function
+  * GameResources.cs -> EndLoadingScreen() function
+  * GameResources.cs -> ShowMessage() function
+  * GameResources.cs -> NewFont() function
+  * GameResources.cs -> NewImage() function
+  * GameResources.cs -> NewTransparentColorImage() function
+  * GameResources.cs -> NewTransparentColourImage() function
+  * GameResources.cs -> NewSound() function
+  * GameResources.cs -> NewMusic() function
+  * GameResources.cs -> FreeFonts() function
+  * GameResources.cs -> FreeImages() function
+  * GameResources.cs -> FreeSounds() function
+  * GameResources.cs -> FreeMusic() function
+  * GameResources.cs -> FreeResources() function
+  * UtilityFunctions.cs -> AddExplosion() function
+  * UtilityFunctions.cs -> AddSplash() function
+  * UtilityFunctions.cs -> AddAnimation() function
+  * UtilityFunctions.cs -> UpdateAnimations() function
+  * UtilityFunctions.cs -> DrawAnimations() function
+  * UtilityFunctions.cs -> DrawAnimationSequence() function
+  * UtilityFunctions.cs -> UpdateAnimations() function
+  * Model/AIHardPlayer.cs -> Target() function
+  * Model/Player.cs -> IsDestroyed() getter
+  * Model/Player.cs -> Hits() getter
+  * Model/Player.cs -> RandomizeDeployment() function
+  * Model/Player.cs -> Player() constructor
+  * Model/SeaGrid.cs -> Height() getter
+  * Model/SeaGrid.cs -> ShipsKilled() getter
+  * Model/SeaGrid.cs -> DummyClass() function
+  * Model/Ship.cs -> Column() getter
+  * Model/Ship.cs -> Direction() getter
+  * Model/Ship.cs -> Ship() constructor
+  * Model/Ship.cs -> Hit() function
+  * Model/Ship.cs -> IsDestroyed() getter
+  * Model/ShipName.cs -> None enum var
+  * Model/ShipName.cs -> Tug enum var
+  * Model/ShipName.cs -> Submarine enum var
+  * Model/ShipName.cs -> Destroyer enum var
+  * Model/ShipName.cs -> Battleship enum var
+  * Model/ShipName.cs -> AircraftCarrier enum var
+
+
+
+
 
