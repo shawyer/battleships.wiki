@@ -72,6 +72,14 @@
   * Model/ShipName.cs -> Battleship enum var
   * Model/ShipName.cs -> AircraftCarrier enum var
 
+# Functionality comparison (Validation)
+Before
+- The play button works when it's clicked, it does what it needs to do which is play the game
+
+After
+- When it's clicked, the play button gone missing and a couple of ships are also gone.
+
+The functionality of the battleship game has somehow changes, the play button now cause more bugs. While previous version allowed us to play the game when we clicked it, but now once we clicked play button, the play button is missing and a couple of ships are gone.
 
 
 
