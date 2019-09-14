@@ -73,14 +73,16 @@
   * Model/ShipName.cs -> AircraftCarrier enum var
 
 # Functionality comparison (Validation)
-Before
-- The play button works when it's clicked, it does what it needs to do which is play the game
+Here are the list of major functions that needs to be compared between the VB version as well as the C# version. Everything was converted successfully and almost running exactly the same as the VB version.
 
-After
-- When it's clicked, the play button gone missing and a couple of ships are also gone.
+Audio = All the audio works normally
+- Loading Music 
+- Background Music
+- Victory/Defeat Music 
 
-The functionality of the battleship game has somehow changes, the play button now cause more bugs. While previous version allowed us to play the game when we clicked it, but now once we clicked play button, the play button is missing and a couple of ships are gone.
-
-
+Visual
+- Loading Screen = In VB version, the loading screen doesn't have any SwinGame Logo at the beginning. 
+- Victory/Defeat Screen = In C# version, there is No Victory/Defeat Screen
+- The FPS Label = In VB version, The FPS will stop at some point and will not be refreshed.
 
 
