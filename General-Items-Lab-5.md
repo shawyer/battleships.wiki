@@ -78,26 +78,27 @@
 # Functionality comparison (Validation)
 Here are the list of major functions that needs to be compared between the VB version as well as the C# version. Everything was converted successfully and almost running exactly the same as the VB version.
 
-Audio = All the audio works normally
+### Audio 
 - Loading Music = Works normally.
 - Background Music = Works normally.
 - Victory/Defeat Music = Works normally.
 
-Visual
+### Visual
 - Loading Screen = In VB version, the loading screen doesn't have any SwinGame Logo at the beginning. 
 - Victory/Defeat Screen = Works normally.
 - The FPS Label = In VB version, The FPS will stop at some point and will not be refreshed.
+- Esc functionality = Works normally.
 
-Ship Placement
+### Ship Placement
 - Placing ship = Still has the same bugs as the VB version.
 - Arrow = Still has no functionality whatsoever.
 - Refresh = Works normally.
 
-Main Menu
+### Main Menu
 - Menu option = Works normally.
 - Difficulty option = Works normally.
 
-Scores
+### Scores
 - High Score = Works normally.
-
+- Entering name = Still has the same bugs.
 
