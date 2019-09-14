@@ -26,7 +26,7 @@
 * Indra is responsible for validatingthe converted C# code.
 
 
-**Missing documentation:**
+# **Missing documentation**
   * GameController.cs -> PlayHitSequence() function
   * GameController.cs -> PlayMissSequence() function
   * GameResources.cs -> LoadFonts() function
