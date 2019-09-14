@@ -17,10 +17,13 @@
 
 **Actions**
 * **(R1)** The conversion of the code from VB to C# will be done on Telerik, which offers the online code conversion tool which was easy to use from the code conversion.
-
 * **(R2)** The coding standard that we used for the C# project will be as below:
   * PacalCasing for classes, methods, interface and library
   * amelCasing for method arguments, variables
+* Kimhong added tutor to the team tools such as Github, Slack, Trello and Toggl.
+* Daniel and Indra finished converting the VB code to C# code and the working converted code has been added to the Github repo under the **workingbuild** branch.
+* Missing code documentation was done by Daniel.
+* Indra is responsible for validatingthe converted C# code.
 
 
 **Missing documentation:**
